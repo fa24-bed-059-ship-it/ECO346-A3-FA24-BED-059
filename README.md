@@ -34,7 +34,7 @@ Data rows with no map unit: **41 rows.** American Samoa, Antigua and Barbuda, Ar
 
 *Why ISO_A3 misses two large countries, and why most unmatched rows are small countries (max 80 words):*
 
-> _Write your answer here in your own words._
+>ISO_A3 misses France and Norway because Natural Earth gives them -99 there. Their shapes don't exactly match the ISO countries: France's includes French Guiana and Norway's includes Svalbard. ISO_A3_EH still has FRA and NOR, so it matches them. Most of the 41 unmatched data rows are small islands and microstates like Malta, Singapore and Bahrain, which are too small to draw at 1:110m scale. Some territories, like Guadeloupe and Reunion, are just part of France's shape ._
 
 **1.4** Focus country **Eritrea**: 2023 solar share = **10.2%** (10.204). It **has a map unit** after the join (ISO_A3_EH = ERI).
 
@@ -64,7 +64,7 @@ Data rows with no map unit: **41 rows.** American Samoa, Antigua and Barbuda, Ar
 
 **2.3** *Which projection a choropleth should use, and why, using the Africa and Europe numbers (max 100 words):*
 
-> _Write your answer here in your own words._
+> A choropleth should use Equal Earth. In a choropleth the colour fills each country's area, so readers judge how important a place is by how much colour they see. That only works if areas are drawn correctly. In Web Mercator, Europe takes 31.1% of the map and Africa only 10.2%, so Europe looks three times bigger. In Equal Earth, Africa is 22.2% and Europe is 17.1%, so Africa is actually bigger. Mercator blows up areas far from the equator, so the solar map would give a misleading picture. (Europe in this file also includes Russia.)
 
 ---
 
@@ -89,7 +89,7 @@ Data rows with no map unit: **41 rows.** American Samoa, Antigua and Barbuda, Ar
 
 **3.3** *Defend the palette choice using the counts above, and say what the other kind of palette would have done (max 80 words):*
 
-> _Write your answer here in your own words._
+>I used a sequential palette because almost every change goes in one direction. Of the 169 countries on the map, 148 rose, 20 did not change and only 1 fell (Slovakia, -0.004 pp, which is basically zero). A diverging palette centred on zero would waste half its colours on falls that hardly exist, leave fewer shades for the rises where all the variation is, and give Slovakia a "decline" colour that makes a tiny change look important.
 
 ---
 
@@ -103,4 +103,4 @@ Each country is a circle whose area is proportional to its 2023 population (Worl
 
 *What the cartogram shows that the Question 1 map hides (max 80 words):*
 
-> _Write your answer here in your own words._
+> The Question 1 map gives the most space to big countries with few people. Australia, Chile and Namibia look large and dark red, while Russia and Canada look huge and pale. The cartogram sizes countries by population. It shows that China and India, at around 6% solar, decide the picture for most of the world's people. Indonesia (0.2%) and Nigeria (0.3%) stand out as big pale circles, while high-solar Australia shrinks to a small circle.
